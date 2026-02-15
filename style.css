@@ -1,0 +1,133 @@
+.main-div{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    background-color:rgb(255, 255, 255);
+    padding: 20px;
+}
+a{
+    text-decoration: none;
+    color: gray;
+}
+.image1 img{
+    width: 100%;
+    height: 300px;
+        margin-bottom: 0px;
+
+} 
+.main-div2  {
+    display: flex  ;
+    flex-wrap: wrap;
+    background-color: rgb(255, 255, 255);
+    justify-content:center ;
+    width: 600px;
+    margin: 0 auto ;
+    /* margin-top: 0px; */
+}
+h1{
+        align-items: center;
+
+}
+.main-div3{
+    display: flex; 
+    color: rgb(255, 255, 255);
+    background-color: rgb(190, 178, 156); 
+      justify-content: space-between;
+    gap: 30px;
+    margin: 0 auto ;
+    height: 250px; 
+}
+.main-div4{
+      justify-content: center;
+      padding-left: 350px ;
+}
+.p1{
+  font-size: 50px;
+  font-weight: lighter;
+  margin-bottom: 0px;
+}
+.p2{
+          padding-left:  100px ;
+}
+.main-div5{
+    display: flex;
+    justify-content: center;
+    gap: 0px;
+    
+}
+.image-2{
+     width: 150px; /* Set the desired width */
+      height: 150px; /* Set the desired height */
+      border-radius: 50%; /* Makes the image circular */
+}
+.m-div5
+{
+    background-color:rgb(168, 151, 187);
+    width: 600px;
+    margin: 0 0px 0 250px ;
+    padding-left: 20px;
+    color: white;
+
+}
+.m-div5-2{
+    background-color: rgb(255, 255, 255);
+    width: 600px;
+    margin: 0 250px 0 30px ;
+    color: rgb(170, 170, 172);
+}
+.main-div7{
+    background-color: rgb(190, 178, 156); 
+    color: rgb(255, 255, 255);
+}
+.h-5{
+    padding-top: 30px;
+    padding-left: 630px;
+    margin-bottom: 3px;
+}
+.p-5{
+        padding-left: 550px;
+        font-size: 30px;
+        margin-top: 1px;
+}
+.main-div7-div{
+    display: flex;
+     width: 800px;
+    margin: 0 0px 0 280px ;
+    gap: 20px;
+}
+.p-6{
+    padding-left: 600px;
+        font-size: 30px;
+}
+
+.main-8{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 50px;
+    gap: 10px;
+}
+.imaa{
+    width: 200px;
+    height: 200px;
+
+}
+.p-8{
+    padding-left: 535px;
+        font-size: 15px;
+        background-color: rgb(168, 151, 187);
+        padding-top: 20px ;
+        padding-bottom: 20px;
+        color: rgb(255, 255, 255);
+        margin-bottom: 0px;
+
+        
+}
+.p-9{
+    padding-left: 570px;
+        font-size: 15px;
+        background-color: rgb(51, 51, 51);
+        padding-top: 20px ;
+        padding-bottom: 20px;
+        color: rgb(255, 255, 255);
+        margin-top: 0px;
+}
